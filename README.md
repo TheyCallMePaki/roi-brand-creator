@@ -42,3 +42,10 @@ Bug reports and pull requests are welcome. For a report, include your browser, d
 ۳. در «فونت»، جفت فونت را انتخاب کنید و از نتیجه خروجی PNG یا JSON بگیرید.
 
 برای اجرای محلی، دستور بخش بالا را داخل همین پوشه اجرا کنید. پیش‌نویس در مرورگر همان دستگاه ذخیره می‌شود. نمایش فونت‌های وب به اینترنت نیاز دارد.
+
+
+## License / مجوز
+
+The project source code is available under the [MIT License](LICENSE). Fonts retain their respective licenses.
+
+کد منبع پروژه تحت [مجوز MIT](LICENSE) منتشر شده است. فونت‌ها تابع مجوزهای خودشان هستند.
